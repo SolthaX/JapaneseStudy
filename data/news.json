@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-18T09:42:44+00:00",
+ "updated": "2026-12-18T17:44:10+00:00",
  "easy": [
+  {
+   "title": "日曜日から月曜日　関東地方でも雪が降りそう",
+   "url": "https://nhkeasier.com/story/10209/",
+   "date": "2026-12-18T20:05:00+09:00"
+  },
+  {
+   "title": "日本銀行が利子を上げることを決めた　今年3回目",
+   "url": "https://nhkeasier.com/story/10210/",
+   "date": "2026-12-18T20:04:00+09:00"
+  },
+  {
+   "title": "専門家の会議　子どもがSNSを使うことについて話し合う",
+   "url": "https://nhkeasier.com/story/10211/",
+   "date": "2026-12-18T20:03:00+09:00"
+  },
+  {
+   "title": "避難所の「TKBB」　 災害が起こってから48時間が目標",
+   "url": "https://nhkeasier.com/story/10212/",
+   "date": "2026-12-18T20:02:00+09:00"
+  },
   {
    "title": "「プライベートな訓練」自衛隊の男性亡くなる　5人逮捕",
    "url": "https://nhkeasier.com/story/10205/",
@@ -105,63 +125,43 @@
    "title": "ロシアにいる北海道新聞の記者「妻と娘に元気だと伝えて」",
    "url": "https://nhkeasier.com/story/10185/",
    "date": "2026-12-10T20:10:00+09:00"
-  },
-  {
-   "title": "羽田空港で雪を片づける訓練があった",
-   "url": "https://nhkeasier.com/story/10186/",
-   "date": "2026-12-10T20:09:00+09:00"
-  },
-  {
-   "title": "「スクイーズ」を電子レンジで温めてやけど　気をつけて",
-   "url": "https://nhkeasier.com/story/10187/",
-   "date": "2026-12-10T20:08:00+09:00"
-  },
-  {
-   "title": "新潟県の小学校でアルパカの「卒業式」",
-   "url": "https://nhkeasier.com/story/10188/",
-   "date": "2026-12-10T20:07:00+09:00"
-  },
-  {
-   "title": "モスクワの裁判所　「北海道新聞の記者を自由にはできない」",
-   "url": "https://nhkeasier.com/story/10181/",
-   "date": "2026-12-09T20:05:00+09:00"
   }
  ],
  "regular": [
   {
-   "title": "【ライブ】安全保障関連3文書を閣議決定 高市首相コメント",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
-   "date": "2026-12-18T18:33:00+09:00"
+   "title": "気象庁と防災庁が会見 後発地震注意情報",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+   "date": "2026-12-19T02:38:21+09:00"
   },
   {
-   "title": "【速報中】日銀 植田総裁が会見 利上げ理由は 暮らしの影響は",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-   "date": "2026-12-18T17:19:58+09:00"
+   "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+   "date": "2026-12-19T02:23:06+09:00"
   },
   {
-   "title": "安全保障関連の3文書 3つの焦点 検討の経緯は",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93694",
-   "date": "2026-12-18T17:43:24+09:00"
+   "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+   "date": "2026-12-19T00:48:00+09:00"
   },
   {
-   "title": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
-   "date": "2026-12-18T18:40:26+09:00"
+   "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
+   "date": "2026-12-19T01:42:13+09:00"
   },
   {
-   "title": "陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93481",
-   "date": "2026-12-18T18:23:25+09:00"
+   "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
+   "date": "2026-12-18T22:41:10+09:00"
   },
   {
-   "title": "【動画】気象予報士が解説 東京23区でも日曜夜から雪か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93742",
-   "date": "2026-12-18T16:19:00+09:00"
+   "title": "【各地の状況】震度5弱の揺れを観測した北海道根室市は",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94026",
+   "date": "2026-12-18T22:14:12+09:00"
   },
   {
-   "title": "NHK紅白歌合戦 出場歌手の曲目決まる【曲目一覧】",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93588",
-   "date": "2026-12-18T17:04:00+09:00"
+   "title": "天皇ご一家　NHK交響楽団 創立100周年公演を鑑賞",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94086",
+   "date": "2026-12-19T00:07:36+09:00"
   }
  ]
 }
